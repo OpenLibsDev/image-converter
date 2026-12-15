@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/image-converter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Image conversion: decode raster images, HEIC and PDF pages; crop, resize, rotate, flip, filter, reach a target file size; encode to 20+ formats; pack many files into a ZIP.",
   "type": "module",
   "main": "./src/image-converter.js",

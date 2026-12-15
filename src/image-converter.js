@@ -34,7 +34,7 @@ import ImageForge from "@openlibsdev/image-forge";
 
 const APP = {
   name: "Image-Converter",
-  version: "1.0.0",
+  version: "1.0.1",
   created: "2026-10-14"
 };
 
