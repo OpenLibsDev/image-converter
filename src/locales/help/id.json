@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Menambahkan berkas",
+   "Jatuhkan gambar ke area unggah atau klik area itu untuk memilih berkas: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD atau PDF (setiap halaman PDF menjadi gambar tersendiri). Berkas muncul di antrean di kanan (di atas pada ponsel)."
+  ],
+  [
+   "Pengaturan konversi",
+   "Di kartu pengaturan pilih format keluaran (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG atau PDF), filter, rotasi dan pencerminan, kualitas untuk format lossy, ukuran berkas sasaran dan, bila perlu, lebar dan tinggi baru (tombol rantai mempertahankan proporsi; tanpanya setiap berkas berukuran tepat seperti itu)."
+  ],
+  [
+   "Konversi dan unduh",
+   "Dengan “Konversi otomatis” aktif, berkas langsung dikonversi dan dikonversi ulang setiap kali pengaturan berubah; jika tidak, tekan “Konversi”. Unduh satu berkas dengan tombol panah di barisnya, atau semua berkas sebagai satu ZIP."
+  ],
+  [
+   "Pangkas dan bandingkan",
+   "Tombol pangkas di sebuah baris memungkinkan Anda memilih bagian gambar yang dipertahankan. Klik gambar mini untuk membandingkan asli dan hasil; seret pembatasnya."
+  ],
+  [
+   "Urungkan, jurnal, impor dan ekspor",
+   "Urungkan dan Ulangi membatalkan perubahan antrean dan pengaturan; Jurnal mencatat semua tindakan dan galat. Ekspor menyimpan pengaturan sebagai berkas proyek dan Impor memuatnya; pekerjaan yang belum disimpan dapat dipulihkan dari jendela Impor."
+  ],
+  [
+   "Pintasan papan ketik",
+   "Ctrl+O — tambah berkas; Enter — konversi; Ctrl+Z — urungkan; Ctrl+Y atau Ctrl+Shift+Z — ulangi; Ctrl+S — jendela Ekspor; Esc — tutup perbandingan."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Afegir fitxers",
+   "Deixeu anar imatges a la zona de càrrega o feu-hi clic per triar fitxers: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD o PDF (cada pàgina del PDF esdevé una imatge a part). Els fitxers apareixen a la cua de la dreta (a dalt en un telèfon)."
+  ],
+  [
+   "Paràmetres de conversió",
+   "A la targeta de paràmetres trieu el format de sortida (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG o PDF), un filtre, la rotació i els voltejos, la qualitat per als formats amb pèrdua, una mida de fitxer objectiu i, si cal, una amplada i una alçada noves (el botó de cadena conserva la proporció; sense ell, cada fitxer té exactament aquesta mida)."
+  ],
+  [
+   "Convertir i baixar",
+   "Amb «Conversió automàtica» activada, els fitxers es converteixen de seguida i de nou després de cada canvi de paràmetres; si no, premeu «Converteix». Baixeu un fitxer amb el botó de fletxa de la seva fila o tots els fitxers en un ZIP."
+  ],
+  [
+   "Retallar i comparar",
+   "El botó de retall d’una fila permet triar la part de la imatge que es conserva. Feu clic en una miniatura per comparar l’original i el resultat; arrossegueu el separador."
+  ],
+  [
+   "Desfer, diari, importar i exportar",
+   "Desfés i Refés reverteixen els canvis de la cua i dels paràmetres; el Diari mostra totes les accions i errors. Exporta desa els paràmetres en un fitxer de projecte i Importa el carrega; la feina no desada es pot restaurar des de la finestra Importa."
+  ],
+  [
+   "Dreceres de teclat",
+   "Ctrl+O — afegir fitxers; Retorn — convertir; Ctrl+Z — desfer; Ctrl+Y o Ctrl+Maj+Z — refer; Ctrl+S — finestra Exporta; Esc — tancar la comparació."
+  ]
+ ]
+}

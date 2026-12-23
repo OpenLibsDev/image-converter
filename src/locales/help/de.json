@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Dateien hinzufügen",
+   "Ziehen Sie Bilder in den Ablagebereich oder klicken Sie darauf, um Dateien zu wählen: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD oder PDF (jede PDF-Seite wird ein eigenes Bild). Die Dateien erscheinen in der Warteschlange rechts (auf dem Handy oben)."
+  ],
+  [
+   "Konvertierungseinstellungen",
+   "Wählen Sie in der Einstellungskarte das Ausgabeformat (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG oder PDF), einen Filter, Drehung und Spiegelung, die Qualität für verlustbehaftete Formate, eine Zieldateigröße und bei Bedarf eine neue Breite und Höhe (der Kettenknopf behält das Seitenverhältnis bei; ohne ihn hat jede Datei genau diese Größe)."
+  ],
+  [
+   "Konvertieren und herunterladen",
+   "Mit „Automatisch konvertieren“ werden Dateien sofort und nach jeder Änderung der Einstellungen erneut konvertiert; sonst drücken Sie „Konvertieren“. Laden Sie eine Datei mit der Pfeiltaste in ihrer Zeile herunter oder alle Dateien als ein ZIP."
+  ],
+  [
+   "Zuschneiden und vergleichen",
+   "Mit der Zuschneidetaste in einer Zeile wählen Sie den Teil des Bildes, der bleiben soll. Klicken Sie auf ein Vorschaubild, um Original und Ergebnis zu vergleichen; ziehen Sie den Trenner."
+  ],
+  [
+   "Rückgängig, Journal, Import und Export",
+   "Rückgängig und Wiederholen nehmen Änderungen an Warteschlange und Einstellungen zurück; das Journal listet alle Aktionen und Fehler. Export speichert die Einstellungen als Projektdatei, Import lädt sie; nicht gespeicherte Arbeit lässt sich im Import-Fenster wiederherstellen."
+  ],
+  [
+   "Tastenkürzel",
+   "Strg+O — Dateien hinzufügen; Enter — konvertieren; Strg+Z — rückgängig; Strg+Y oder Strg+Umschalt+Z — wiederholen; Strg+S — Export-Fenster; Esc — Vergleich schließen."
+  ]
+ ]
+}

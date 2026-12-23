@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Adicionar ficheiros",
+   "Largue imagens na área de carregamento ou clique nela para escolher ficheiros: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD ou PDF (cada página do PDF passa a ser uma imagem separada). Os ficheiros aparecem na fila à direita (em cima num telemóvel)."
+  ],
+  [
+   "Definições de conversão",
+   "No cartão de definições escolha o formato de saída (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG ou PDF), um filtro, a rotação e os espelhamentos, a qualidade para formatos com perdas, um tamanho de ficheiro pretendido e, se necessário, uma nova largura e altura (o botão de corrente mantém as proporções; sem ele, cada ficheiro fica exatamente com esse tamanho)."
+  ],
+  [
+   "Converter e transferir",
+   "Com «Conversão automática» ativa, os ficheiros são convertidos de imediato e de novo após cada alteração das definições; caso contrário, prima «Converter». Transfira um ficheiro com o botão de seta da sua linha, ou todos os ficheiros num ZIP."
+  ],
+  [
+   "Recortar e comparar",
+   "O botão de recorte de uma linha permite escolher a parte da imagem a manter. Clique numa miniatura para comparar o original e o resultado; arraste o divisor."
+  ],
+  [
+   "Anular, diário, importar e exportar",
+   "Anular e Refazer revertem as alterações à fila e às definições; o Diário lista todas as ações e erros. Exportar guarda as definições num ficheiro de projeto e Importar carrega-o; o trabalho não guardado pode ser restaurado na janela Importar."
+  ],
+  [
+   "Atalhos de teclado",
+   "Ctrl+O — adicionar ficheiros; Enter — converter; Ctrl+Z — anular; Ctrl+Y ou Ctrl+Shift+Z — refazer; Ctrl+S — janela Exportar; Esc — fechar a comparação."
+  ]
+ ]
+}

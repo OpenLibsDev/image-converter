@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Aggiungere file",
+   "Trascina le immagini nell’area di caricamento o fai clic su di essa per scegliere i file: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD o PDF (ogni pagina del PDF diventa un’immagine separata). I file compaiono nella coda a destra (in alto su un telefono)."
+  ],
+  [
+   "Impostazioni di conversione",
+   "Nella scheda delle impostazioni scegli il formato di uscita (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG o PDF), un filtro, rotazione e ribaltamenti, la qualità per i formati con perdita, una dimensione del file desiderata e, se serve, una nuova larghezza e altezza (il pulsante a catena mantiene le proporzioni; senza, ogni file ha esattamente queste dimensioni)."
+  ],
+  [
+   "Convertire e scaricare",
+   "Con «Conversione automatica» attiva, i file vengono convertiti subito e di nuovo dopo ogni modifica delle impostazioni; altrimenti premi «Converti». Scarica un file con il pulsante freccia nella sua riga, o tutti i file in un unico ZIP."
+  ],
+  [
+   "Ritagliare e confrontare",
+   "Il pulsante di ritaglio in una riga permette di scegliere la parte dell’immagine da tenere. Fai clic su una miniatura per confrontare originale e risultato; trascina il divisore."
+  ],
+  [
+   "Annulla, registro, importazione ed esportazione",
+   "Annulla e Ripeti ripristinano le modifiche alla coda e alle impostazioni; il Registro elenca tutte le azioni e gli errori. Esporta salva le impostazioni in un file di progetto e Importa lo carica; il lavoro non salvato si può recuperare dalla finestra Importa."
+  ],
+  [
+   "Scorciatoie da tastiera",
+   "Ctrl+O — aggiungi file; Invio — converti; Ctrl+Z — annulla; Ctrl+Y o Ctrl+Maiusc+Z — ripeti; Ctrl+S — finestra Esporta; Esc — chiudi il confronto."
+  ]
+ ]
+}

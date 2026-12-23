@@ -1,0 +1,169 @@
+<!--
+  image-converter_tpl.html — the template of the image converter: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  image-converter_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (image-converter.html) replaces the block here.
+-->
+
+<!-- drop or choose pictures, convert, download; the queue -->
+<template data-block="result">
+  <div id="dropzone" class="dropzone p-4 text-center mb-3">
+          <i class="bi bi-cloud-arrow-up fs-1 text-secondary" aria-hidden="true"></i>
+          <div class="fw-semibold mt-2" data-i18n="dropTitle">Drop images here</div>
+          <div class="text-secondary small" data-i18n="dropHint">or click to choose files (JPG, PNG, WebP, AVIF, GIF, BMP, SVG, ICO, HEIC, PDF)</div>
+          <input id="fileInput" type="file" accept="image/*,.avif,.ico,.bmp,.svg,.gif,.tif,.tiff,.psd,.dds,.exr,.tga,.heic,.heif,image/heic,image/heif,application/pdf,.pdf" multiple hidden>
+        </div>
+
+  <div class="d-flex flex-wrap gap-2 mb-3">
+          <button id="convertBtn" type="button" class="btn btn-primary">
+            <i class="bi bi-arrow-repeat me-1"></i><span data-i18n="btnConvert">Convert</span>
+          </button>
+          <button id="downloadAllBtn" type="button" class="btn btn-success">
+            <i class="bi bi-file-earmark-zip me-1"></i><span data-i18n="btnDownloadAll">Download all (ZIP)</span>
+          </button>
+          <button id="clearBtn" type="button" class="btn btn-outline-danger ms-auto">
+            <i class="bi bi-trash me-1"></i><span data-i18n="btnClear">Clear</span>
+          </button>
+        </div>
+
+  <section class="ol-part" aria-labelledby="icQueueTitle">
+    <h3 class="ol-part-title" id="icQueueTitle" data-i18n="queueTitle">Queue</h3>
+    <div class="table-responsive">
+              <table class="table table-sm align-middle mb-0">
+                <thead>
+                  <tr>
+                    <td></td>
+                    <th data-i18n="thName">Name</th>
+                    <th data-i18n="thSize">Size</th>
+                    <th data-i18n="thDims">Dimensions</th>
+                    <th data-i18n="thStatus">Status</th>
+                    <th data-i18n="thOutput">Output</th>
+                    <th class="text-end" data-i18n="thAction">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="queueBody">
+                  <tr><td colspan="7" class="text-center text-secondary py-4" data-i18n="noImages">No images added</td></tr>
+                </tbody>
+              </table>
+            </div>
+  </section>
+</template>
+
+<template data-block="settings">
+  <div class="ol-pad">
+    <div class="form-check form-switch mb-3">
+      <input id="autoChk" class="form-check-input" type="checkbox" role="switch" checked>
+      <label class="form-check-label" for="autoChk" data-i18n="autoConvert">Auto-convert</label>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="filterSel" data-i18n="filterLabel">Filter</label>
+      <select id="filterSel" class="form-select">
+        <option value="none" data-i18n="filterNone">No filter</option>
+        <option value="grayscale" data-i18n="filterGray">Grayscale</option>
+        <option value="sepia" data-i18n="filterSepia">Sepia</option>
+        <option value="invert" data-i18n="filterInvert">Invert</option>
+        <option value="bright" data-i18n="filterBright">Brighter</option>
+        <option value="contrast" data-i18n="filterContrast">Contrast</option>
+        <option value="saturate" data-i18n="filterSaturate">Saturate</option>
+        <option value="blur" data-i18n="filterBlur">Blur</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label class="form-label d-block" data-i18n="transformLabel">Rotate and flip</label>
+      <div class="btn-group w-100" role="group">
+        <button id="rotL" type="button" class="btn btn-outline-secondary" data-i18n-title="rotateLeft" title="Rotate left"><i class="bi bi-arrow-counterclockwise"></i></button>
+        <button id="rotR" type="button" class="btn btn-outline-secondary" data-i18n-title="rotateRight" title="Rotate right"><i class="bi bi-arrow-clockwise"></i></button>
+        <button id="flipH" type="button" class="btn btn-outline-secondary" data-i18n-title="flipHoriz" title="Flip horizontally"><i class="bi bi-symmetry-vertical"></i></button>
+        <button id="flipV" type="button" class="btn btn-outline-secondary" data-i18n-title="flipVert" title="Flip vertically"><i class="bi bi-symmetry-horizontal"></i></button>
+      </div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="targetKB" data-i18n="targetLabel">Target size, KB (0 = off)</label>
+      <input id="targetKB" type="number" class="form-control" min="0" value="0" aria-describedby="targetHint">
+      <div id="targetHint" class="form-text"></div>
+    </div>
+    <hr>
+
+    <div id="saveBlock"></div>
+
+  </div>
+</template>
+
+<template data-block="export-body">
+  <p class="text-secondary small" data-i18n="exportDesc">Download the converted files and/or save project settings.</p>
+  <div class="d-grid gap-2">
+    <button type="button" class="btn btn-success" id="exportZipBtn"><i class="bi bi-file-earmark-zip me-1"></i><span data-i18n="btnDownloadAll">Download all (ZIP)</span></button>
+    <button type="button" class="btn btn-primary" id="exportSaveBtn"><i class="bi bi-save me-1"></i><span data-i18n="exportSave">Save project</span></button>
+  </div>
+
+
+</template>
+
+<!-- cropping a picture; comparing before and after -->
+<template data-block="modals-extra">
+  <div class="modal fade" id="cropModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="cropTitle">Crop</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <div class="small text-secondary mb-2" data-i18n="cropHint">Select an area with the mouse or finger</div>
+          <div id="cropWrap">
+            <img id="cropImg" alt="">
+            <div id="cropSel"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" id="cropClearBtn" data-i18n="cropClear">Reset</button>
+          <button type="button" class="btn btn-primary" id="cropApplyBtn" data-bs-dismiss="modal" data-i18n="cropApply">Apply</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="compareModal" tabindex="-1">
+    <div class="modal-dialog modal-fullscreen">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title text-truncate me-2" id="compareTitle"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0 position-relative">
+          <div id="cmp" class="cmp">
+            <div id="cmpStage" class="cmp-stage">
+              <img id="cmpAfter" class="cmp-img" alt="">
+              <img id="cmpBefore" class="cmp-img cmp-before" alt="">
+              <div id="cmpDivider" class="cmp-divider"><span class="cmp-handle"><i class="bi bi-arrow-left-right"></i></span></div>
+            </div>
+            <span class="cmp-label cmp-label-left" data-i18n="cmpBefore">Original</span>
+            <span id="cmpLabelRight" class="cmp-label cmp-label-right" data-i18n="cmpAfter">Result</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- a picture in the queue (the interface copies it per picture) -->
+<template data-block="row">
+  <tr draggable="true">
+    <td><i class="bi bi-grip-vertical grip me-1"></i><img class="thumb ic-thumb" draggable="false" alt=""></td>
+    <td class="text-break"><i class="bi bi-crop me-1 ic-cropmark d-none"></i><span class="ic-name"></span></td>
+    <td class="ic-size"></td>
+    <td class="ic-dims"></td>
+    <td><span class="badge ic-status"></span></td>
+    <td class="ic-out"></td>
+    <td class="text-end text-nowrap">
+      <button type="button" class="btn btn-sm btn-outline-secondary ic-cropbtn"><i class="bi bi-crop"></i></button>
+      <button type="button" class="btn btn-sm btn-outline-primary ic-dlbtn"><i class="bi bi-download"></i></button>
+      <button type="button" class="btn btn-sm btn-outline-danger ic-rmbtn"><i class="bi bi-x-lg"></i></button>
+    </td>
+  </tr>
+</template>
+
+<!-- the queue with no pictures -->
+<template data-block="empty">
+  <tr><td colspan="7" class="text-center text-secondary py-4 ic-empty"></td></tr>
+</template>

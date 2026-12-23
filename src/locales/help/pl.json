@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Dodawanie plików",
+   "Upuść obrazy na obszar dodawania lub kliknij go, aby wybrać pliki: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD lub PDF (każda strona PDF staje się osobnym obrazem). Pliki pojawiają się w kolejce po prawej (na telefonie u góry)."
+  ],
+  [
+   "Ustawienia konwersji",
+   "W karcie ustawień wybierz format wyjściowy (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG lub PDF), filtr, obrót i odbicia, jakość dla formatów stratnych, docelowy rozmiar pliku oraz w razie potrzeby nową szerokość i wysokość (przycisk z łańcuchem zachowuje proporcje; bez niego każdy plik ma dokładnie ten rozmiar)."
+  ],
+  [
+   "Konwersja i pobieranie",
+   "Przy włączonej „Automatycznej konwersji” pliki są konwertowane od razu i ponownie po każdej zmianie ustawień; w przeciwnym razie naciśnij „Konwertuj”. Pobierz jeden plik przyciskiem ze strzałką w jego wierszu albo wszystkie pliki jako jeden ZIP."
+  ],
+  [
+   "Kadrowanie i porównanie",
+   "Przycisk kadrowania w wierszu pozwala wybrać część obrazu, która zostaje. Kliknij miniaturę, aby porównać oryginał z wynikiem; przeciągaj separator."
+  ],
+  [
+   "Cofanie, dziennik, import i eksport",
+   "Cofnij i Ponów wycofują zmiany kolejki i ustawień; Dziennik pokazuje wszystkie działania i błędy. Eksport zapisuje ustawienia w pliku projektu, a Import go wczytuje; niezapisaną pracę można przywrócić w oknie Importu."
+  ],
+  [
+   "Skróty klawiszowe",
+   "Ctrl+O — dodaj pliki; Enter — konwertuj; Ctrl+Z — cofnij; Ctrl+Y lub Ctrl+Shift+Z — ponów; Ctrl+S — okno Eksportu; Esc — zamknij porównanie."
+  ]
+ ]
+}

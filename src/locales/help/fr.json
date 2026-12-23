@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Ajouter des fichiers",
+   "Déposez des images sur la zone de dépôt ou cliquez dessus pour choisir des fichiers : JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD ou PDF (chaque page PDF devient une image distincte). Les fichiers apparaissent dans la file à droite (en haut sur un téléphone)."
+  ],
+  [
+   "Paramètres de conversion",
+   "Dans la carte des paramètres, choisissez le format de sortie (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG ou PDF), un filtre, la rotation et les miroirs, la qualité pour les formats avec perte, une taille de fichier cible et, si besoin, une nouvelle largeur et une nouvelle hauteur (le bouton chaîne conserve les proportions ; sans lui, chaque fichier a exactement cette taille)."
+  ],
+  [
+   "Convertir et télécharger",
+   "Avec « Conversion automatique », les fichiers sont convertis tout de suite et de nouveau après chaque changement de paramètres ; sinon appuyez sur « Convertir ». Téléchargez un fichier avec le bouton flèche de sa ligne, ou tous les fichiers en un seul ZIP."
+  ],
+  [
+   "Recadrer et comparer",
+   "Le bouton de recadrage d’une ligne permet de choisir la partie de l’image à garder. Cliquez sur une miniature pour comparer l’original et le résultat ; faites glisser le séparateur."
+  ],
+  [
+   "Annuler, journal, import et export",
+   "Annuler et Rétablir reviennent sur les changements de la file et des paramètres ; le Journal liste toutes les actions et erreurs. Exporter enregistre les paramètres dans un fichier de projet et Importer le charge ; le travail non enregistré peut être restauré depuis la fenêtre Importer."
+  ],
+  [
+   "Raccourcis clavier",
+   "Ctrl+O — ajouter des fichiers ; Entrée — convertir ; Ctrl+Z — annuler ; Ctrl+Y ou Ctrl+Maj+Z — rétablir ; Ctrl+S — fenêtre Exporter ; Échap — fermer la comparaison."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Bæta við skrám",
+   "Slepptu myndum á innsetningarsvæðið eða smelltu á það til að velja skrár: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD eða PDF (hver PDF-síða verður sérstök mynd). Skrárnar birtast í biðröðinni hægra megin (efst í síma)."
+  ],
+  [
+   "Umbreytingarstillingar",
+   "Á stillingaspjaldinu velur þú úttakssnið (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG eða PDF), síu, snúning og speglanir, gæði fyrir snið með tapi, æskilega skráarstærð og ef þarf nýja breidd og hæð (keðjuhnappurinn heldur hlutföllunum; án hans verður hver skrá nákvæmlega sú stærð)."
+  ],
+  [
+   "Umbreyta og sækja",
+   "Þegar „Sjálfvirk umbreyting“ er virk eru skrár umbreyttar strax og aftur eftir hverja breytingu á stillingum; annars ýtir þú á „Umbreyta“. Sæktu eina skrá með örvarhnappinum í línu hennar eða allar skrár sem eitt ZIP."
+  ],
+  [
+   "Skera og bera saman",
+   "Skurðarhnappurinn í línu leyfir þér að velja þann hluta myndarinnar sem á að halda. Smelltu á smámynd til að bera saman frumritið og útkomuna; dragðu skilin."
+  ],
+  [
+   "Afturkalla, dagbók, innflutningur og útflutningur",
+   "Afturkalla og Endurgera taka til baka breytingar á biðröð og stillingum; Dagbókin sýnir allar aðgerðir og villur. Flytja út vistar stillingarnar í verkefnisskrá og Flytja inn hleður henni; óvistaða vinnu má endurheimta í glugganum Flytja inn."
+  ],
+  [
+   "Flýtilyklar",
+   "Ctrl+O — bæta við skrám; Enter — umbreyta; Ctrl+Z — afturkalla; Ctrl+Y eða Ctrl+Shift+Z — endurgera; Ctrl+S — glugginn Flytja út; Esc — loka samanburði."
+  ]
+ ]
+}

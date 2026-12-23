@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Přidání souborů",
+   "Přetáhněte obrázky do oblasti pro soubory nebo na ni klikněte a vyberte soubory: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD nebo PDF (každá stránka PDF se stane samostatným obrázkem). Soubory se objeví ve frontě vpravo (na telefonu nahoře)."
+  ],
+  [
+   "Nastavení převodu",
+   "V kartě nastavení zvolte výstupní formát (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG nebo PDF), filtr, otočení a převrácení, kvalitu pro ztrátové formáty, cílovou velikost souboru a v případě potřeby novou šířku a výšku (tlačítko s řetízkem zachová poměr stran; bez něj má každý soubor přesně tuto velikost)."
+  ],
+  [
+   "Převod a stažení",
+   "Se zapnutým „Automatickým převodem“ se soubory převedou hned a znovu po každé změně nastavení; jinak stiskněte „Převést“. Stáhněte jeden soubor tlačítkem se šipkou v jeho řádku, nebo všechny soubory jako jeden ZIP."
+  ],
+  [
+   "Oříznutí a porovnání",
+   "Tlačítko oříznutí v řádku umožní vybrat část obrázku, která zůstane. Kliknutím na miniaturu porovnáte originál a výsledek; táhněte dělicí čáru."
+  ],
+  [
+   "Zpět, deník, import a export",
+   "Zpět a Znovu vracejí změny fronty a nastavení; Deník ukazuje všechny akce a chyby. Export uloží nastavení do souboru projektu a Import ho načte; neuloženou práci lze obnovit v okně Importu."
+  ],
+  [
+   "Klávesové zkratky",
+   "Ctrl+O — přidat soubory; Enter — převést; Ctrl+Z — zpět; Ctrl+Y nebo Ctrl+Shift+Z — znovu; Ctrl+S — okno Exportu; Esc — zavřít porovnání."
+  ]
+ ]
+}

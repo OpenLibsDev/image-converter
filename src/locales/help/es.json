@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Añadir archivos",
+   "Suelta imágenes en la zona de carga o haz clic en ella para elegir archivos: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD o PDF (cada página del PDF se convierte en una imagen aparte). Los archivos aparecen en la cola a la derecha (arriba en un teléfono)."
+  ],
+  [
+   "Ajustes de conversión",
+   "En la tarjeta de ajustes elige el formato de salida (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG o PDF), un filtro, la rotación y los volteos, la calidad para formatos con pérdida, un tamaño de archivo objetivo y, si hace falta, un ancho y un alto nuevos (el botón de cadena conserva la proporción; sin él, cada archivo tiene exactamente ese tamaño)."
+  ],
+  [
+   "Convertir y descargar",
+   "Con «Conversión automática» activada, los archivos se convierten al instante y de nuevo tras cada cambio de ajustes; si no, pulsa «Convertir». Descarga un archivo con el botón de flecha de su fila o todos los archivos en un ZIP."
+  ],
+  [
+   "Recortar y comparar",
+   "El botón de recorte de una fila permite elegir la parte de la imagen que se conserva. Haz clic en una miniatura para comparar el original y el resultado; arrastra el divisor."
+  ],
+  [
+   "Deshacer, diario, importar y exportar",
+   "Deshacer y Rehacer revierten los cambios de la cola y de los ajustes; el Diario muestra todas las acciones y errores. Exportar guarda los ajustes en un archivo de proyecto e Importar lo carga; el trabajo sin guardar se puede restaurar desde la ventana Importar."
+  ],
+  [
+   "Atajos de teclado",
+   "Ctrl+O — añadir archivos; Intro — convertir; Ctrl+Z — deshacer; Ctrl+Y o Ctrl+Mayús+Z — rehacer; Ctrl+S — ventana Exportar; Esc — cerrar la comparación."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Fitxategiak gehitzea",
+   "Jaregin irudiak kargatzeko eremuan edo egin klik bertan fitxategiak aukeratzeko: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD edo PDF (PDFaren orri bakoitza irudi bereizia bihurtzen da). Fitxategiak eskuineko ilaran agertzen dira (telefonoan goian)."
+  ],
+  [
+   "Bihurketa-ezarpenak",
+   "Ezarpen-txartelean aukeratu irteerako formatua (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG edo PDF), iragazki bat, biraketa eta ispilatzeak, galerak dituzten formatuen kalitatea, helburuko fitxategi-tamaina eta, behar izanez gero, zabalera eta altuera berriak (kate-botoiak proportzioak gordetzen ditu; hura gabe, fitxategi bakoitzak tamaina hori du zehazki)."
+  ],
+  [
+   "Bihurtu eta deskargatu",
+   "«Bihurketa automatikoa» aktibatuta badago, fitxategiak berehala bihurtzen dira eta berriro ezarpenen aldaketa bakoitzaren ondoren; bestela sakatu «Bihurtu». Deskargatu fitxategi bat bere errenkadako gezi-botoiarekin edo fitxategi guztiak ZIP bakar batean."
+  ],
+  [
+   "Moztu eta alderatu",
+   "Errenkadako mozteko botoiak irudiaren zein zati gordeko den aukeratzen uzten du. Egin klik miniatura batean jatorrizkoa eta emaitza alderatzeko; arrastatu bereizlea."
+  ],
+  [
+   "Desegin, egunkaria, inportatu eta esportatu",
+   "Desegin eta Berregin aukerek ilararen eta ezarpenen aldaketak atzera egiten dituzte; Egunkariak ekintza eta errore guztiak erakusten ditu. Esportatuk ezarpenak proiektu-fitxategi batean gordetzen ditu eta Inportatuk kargatzen du; gorde gabeko lana Inportatu leihoan berreskura daiteke."
+  ],
+  [
+   "Laster-teklak",
+   "Ctrl+O — gehitu fitxategiak; Enter — bihurtu; Ctrl+Z — desegin; Ctrl+Y edo Ctrl+Shift+Z — berregin; Ctrl+S — Esportatu leihoa; Esc — itxi alderaketa."
+  ]
+ ]
+}

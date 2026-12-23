@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Fájlok hozzáadása",
+   "Húzza a képeket a feltöltési területre, vagy kattintson rá a fájlok kiválasztásához: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD vagy PDF (minden PDF-oldalból külön kép lesz). A fájlok a jobb oldali sorban jelennek meg (telefonon felül)."
+  ],
+  [
+   "Átalakítási beállítások",
+   "A beállítások kártyán válassza ki a kimeneti formátumot (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG vagy PDF), egy szűrőt, a forgatást és a tükrözéseket, a veszteséges formátumok minőségét, a kívánt fájlméretet, és szükség esetén az új szélességet és magasságot (a lánc gomb megtartja az arányokat; nélküle minden fájl pontosan ekkora lesz)."
+  ],
+  [
+   "Átalakítás és letöltés",
+   "Bekapcsolt „Automatikus átalakítás” mellett a fájlok azonnal és minden beállításváltozás után újra átalakulnak; egyébként nyomja meg az „Átalakítás” gombot. Egy fájlt a sorában lévő nyíl gombbal tölthet le, vagy az összeset egyetlen ZIP-ben."
+  ],
+  [
+   "Vágás és összehasonlítás",
+   "A sorban lévő vágás gombbal kiválaszthatja a kép megtartandó részét. Kattintson egy bélyegképre az eredeti és az eredmény összehasonlításához; húzza az elválasztót."
+  ],
+  [
+   "Visszavonás, napló, importálás és exportálás",
+   "A Visszavonás és az Újra visszaállítja a sor és a beállítások változásait; a Napló minden műveletet és hibát mutat. Az Exportálás projektfájlba menti a beállításokat, az Importálás betölti; a nem mentett munka az Importálás ablakban visszaállítható."
+  ],
+  [
+   "Billentyűparancsok",
+   "Ctrl+O — fájlok hozzáadása; Enter — átalakítás; Ctrl+Z — visszavonás; Ctrl+Y vagy Ctrl+Shift+Z — újra; Ctrl+S — Exportálás ablak; Esc — összehasonlítás bezárása."
+  ]
+ ]
+}

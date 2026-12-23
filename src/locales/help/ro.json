@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Adăugarea fișierelor",
+   "Trageți imagini în zona de încărcare sau faceți clic pe ea pentru a alege fișiere: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD sau PDF (fiecare pagină PDF devine o imagine separată). Fișierele apar în coada din dreapta (sus pe telefon)."
+  ],
+  [
+   "Setările de conversie",
+   "În cardul de setări alegeți formatul de ieșire (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG sau PDF), un filtru, rotirea și oglindirile, calitatea pentru formatele cu pierderi, o dimensiune țintă a fișierului și, dacă e nevoie, o lățime și o înălțime noi (butonul cu lanț păstrează proporțiile; fără el, fiecare fișier are exact această dimensiune)."
+  ],
+  [
+   "Conversie și descărcare",
+   "Cu „Conversie automată” activată, fișierele se convertesc imediat și din nou după fiecare modificare a setărilor; altfel apăsați „Convertește”. Descărcați un fișier cu butonul săgeată din rândul lui sau toate fișierele într-un singur ZIP."
+  ],
+  [
+   "Decupare și comparare",
+   "Butonul de decupare dintr-un rând vă permite să alegeți partea din imagine care rămâne. Faceți clic pe o miniatură pentru a compara originalul cu rezultatul; trageți separatorul."
+  ],
+  [
+   "Anulare, jurnal, import și export",
+   "Anulare și Refacere revin asupra modificărilor cozii și setărilor; Jurnalul arată toate acțiunile și erorile. Exportul salvează setările într-un fișier de proiect, iar Importul îl încarcă; munca nesalvată poate fi restaurată în fereastra Import."
+  ],
+  [
+   "Comenzi rapide de la tastatură",
+   "Ctrl+O — adăugare fișiere; Enter — convertire; Ctrl+Z — anulare; Ctrl+Y sau Ctrl+Shift+Z — refacere; Ctrl+S — fereastra Export; Esc — închiderea comparației."
+  ]
+ ]
+}

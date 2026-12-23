@@ -16,7 +16,7 @@
  *   - project helpers         -> settings in/out of a project JSON
  *
  * Dependencies are bare specifiers resolved by the host page's import map:
- *   "@openlibsdev/image-forge"                      every encoder (and HEIC decoding)
+ *   "image-forge"                      every encoder (and HEIC decoding)
  *   "jszip"                            ZIP archive
  *   "pdfjs-dist"                       PDF page rendering
  *   "pdfjs-dist/build/pdf.worker.min.js" the pdf.js worker script — its URL
@@ -34,7 +34,7 @@ import ImageForge from "@openlibsdev/image-forge";
 
 const APP = {
   name: "Image-Converter",
-  version: "1.0.1",
+  version: "1.1.0",
   created: "2026-10-14"
 };
 

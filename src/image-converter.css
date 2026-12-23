@@ -1,0 +1,20 @@
+.dropzone{border:2px dashed var(--bs-border-color);border-radius:.5rem;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+.dropzone:hover{border-color:var(--bs-primary)}
+.dropzone.dragover{border-color:var(--bs-primary);background-color:var(--bs-tertiary-bg)}
+.thumb{width:48px;height:48px;object-fit:cover;border-radius:.25rem;background-color:var(--bs-tertiary-bg);cursor:pointer}
+.cmp{position:absolute;inset:0;overflow:hidden;touch-action:none;
+  background-image:linear-gradient(45deg,#8888 25%,transparent 25%),linear-gradient(-45deg,#8888 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#8888 75%),linear-gradient(-45deg,transparent 75%,#8888 75%);
+  background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0}
+.cmp-stage{position:absolute;overflow:hidden;width:var(--ic-stage-w,auto);height:var(--ic-stage-h,auto);left:var(--ic-stage-left,0);top:var(--ic-stage-top,0)}
+.cmp-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+.cmp-before{clip-path:var(--ic-cmp-clip,inset(0 50% 0 0))}
+.cmp-divider{position:absolute;top:0;bottom:0;left:var(--ic-cmp-left,50%);width:2px;margin-left:-1px;background:var(--bs-primary);cursor:ew-resize}
+.cmp-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--bs-primary);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(0,0,0,.2)}
+.cmp-label{position:absolute;top:.5rem;padding:.15rem .5rem;border-radius:.25rem;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;pointer-events:none}
+.cmp-label-left{left:.5rem}.cmp-label-right{right:.5rem}
+#cropWrap{position:relative;display:inline-block;max-width:100%;touch-action:none}
+#cropImg{max-width:100%;max-height:60vh;display:block;user-select:none;-webkit-user-drag:none}
+#cropSel{position:absolute;border:2px dashed var(--bs-primary);background:rgba(13,110,253,.15);display:none;pointer-events:none;left:var(--ic-crop-left,0);top:var(--ic-crop-top,0);width:var(--ic-crop-w,0);height:var(--ic-crop-h,0)}
+#cropSel.ic-visible{display:block}
+.grip{cursor:grab;color:var(--bs-secondary)}
+tr.dragging{opacity:.5}

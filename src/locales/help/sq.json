@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Shtimi i skedarëve",
+   "Lëshoni imazhet në zonën e ngarkimit ose klikojeni për të zgjedhur skedarë: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD ose PDF (çdo faqe PDF bëhet imazh më vete). Skedarët shfaqen në radhë djathtas (lart në telefon)."
+  ],
+  [
+   "Cilësimet e konvertimit",
+   "Në kartën e cilësimeve zgjidhni formatin e daljes (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG ose PDF), një filtër, rrotullimin dhe pasqyrimet, cilësinë për formatet me humbje, madhësinë e synuar të skedarit dhe, nëse duhet, gjerësinë dhe lartësinë e re (butoni me zinxhir ruan përpjesëtimet; pa të, çdo skedar ka pikërisht këtë madhësi)."
+  ],
+  [
+   "Konvertimi dhe shkarkimi",
+   "Me «Konvertim automatik» të aktivizuar, skedarët konvertohen menjëherë dhe sërish pas çdo ndryshimi të cilësimeve; përndryshe shtypni «Konverto». Shkarkoni një skedar me butonin shigjetë në rreshtin e tij ose të gjithë skedarët si një ZIP."
+  ],
+  [
+   "Prerja dhe krahasimi",
+   "Butoni i prerjes në një rresht ju lejon të zgjidhni pjesën e imazhit që mbetet. Klikoni një miniaturë për të krahasuar origjinalin me rezultatin; tërhiqni ndarësin."
+  ],
+  [
+   "Zhbërja, ditari, importi dhe eksporti",
+   "Zhbëj dhe Ribëj kthejnë ndryshimet e radhës dhe të cilësimeve; Ditari tregon të gjitha veprimet dhe gabimet. Eksporti i ruan cilësimet në një skedar projekti dhe Importi e ngarkon; puna e paruajtur mund të rikthehet në dritaren Import."
+  ],
+  [
+   "Shkurtore tastiere",
+   "Ctrl+O — shto skedarë; Enter — konverto; Ctrl+Z — zhbëj; Ctrl+Y ose Ctrl+Shift+Z — ribëj; Ctrl+S — dritarja Eksport; Esc — mbyll krahasimin."
+  ]
+ ]
+}

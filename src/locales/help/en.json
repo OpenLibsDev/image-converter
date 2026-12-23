@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Adding files",
+   "Drop images onto the drop area or click it to choose files: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD or PDF (every PDF page becomes a separate image). The files appear in the queue on the right (on top on a phone)."
+  ],
+  [
+   "Conversion settings",
+   "In the settings card choose the output format (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG or PDF), a filter, rotation and flips, the quality for lossy formats, a target file size and, if needed, a new width and height (the chain button keeps the proportions; without it every file is exactly that size)."
+  ],
+  [
+   "Convert and download",
+   "With “Auto-convert” on, files are converted at once and again after every change of the settings; otherwise press “Convert”. Download one file with the arrow button in its row, or all files as one ZIP."
+  ],
+  [
+   "Crop and compare",
+   "The crop button in a row lets you select the part of the image to keep. Click a thumbnail to compare the original and the result; drag the divider."
+  ],
+  [
+   "Undo, journal, import and export",
+   "Undo and Redo roll back changes to the queue and the settings; the Journal lists every action and error. Export saves the settings as a project file and Import loads it; unsaved work can be restored from the Import window."
+  ],
+  [
+   "Keyboard shortcuts",
+   "Ctrl+O — add files; Enter — convert; Ctrl+Z — undo; Ctrl+Y or Ctrl+Shift+Z — redo; Ctrl+S — the Export window; Esc — close the comparison."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Dodavanje datoteka",
+   "Ispustite slike na područje za datoteke ili kliknite na njega da odaberete datoteke: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD ili PDF (svaka stranica PDF-a postaje zasebna slika). Datoteke se pojavljuju u redu čekanja desno (na mobitelu gore)."
+  ],
+  [
+   "Postavke pretvorbe",
+   "U kartici postavki odaberite izlazni format (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG ili PDF), filtar, rotaciju i zrcaljenja, kvalitetu za formate s gubicima, ciljanu veličinu datoteke i po potrebi novu širinu i visinu (gumb s lančićem čuva omjer; bez njega svaka je datoteka točno te veličine)."
+  ],
+  [
+   "Pretvorba i preuzimanje",
+   "Uz uključenu „Automatsku pretvorbu” datoteke se pretvaraju odmah i ponovno nakon svake promjene postavki; inače pritisnite „Pretvori”. Preuzmite jednu datoteku gumbom sa strelicom u njezinu retku ili sve datoteke kao jedan ZIP."
+  ],
+  [
+   "Obrezivanje i usporedba",
+   "Gumb za obrezivanje u retku omogućuje odabir dijela slike koji ostaje. Kliknite sličicu da usporedite izvornik i rezultat; povlačite razdjelnik."
+  ],
+  [
+   "Poništavanje, dnevnik, uvoz i izvoz",
+   "Poništi i Ponovi vraćaju promjene reda čekanja i postavki; Dnevnik prikazuje sve radnje i pogreške. Izvoz sprema postavke u datoteku projekta, a Uvoz je učitava; nespremljeni rad može se vratiti u prozoru Uvoza."
+  ],
+  [
+   "Tipkovnički prečaci",
+   "Ctrl+O — dodaj datoteke; Enter — pretvori; Ctrl+Z — poništi; Ctrl+Y ili Ctrl+Shift+Z — ponovi; Ctrl+S — prozor Izvoza; Esc — zatvori usporedbu."
+  ]
+ ]
+}

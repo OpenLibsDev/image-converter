@@ -1,9 +1,10 @@
-// Type definitions for @openlibsdev/image-converter 1.0.1
-// Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/image-converter/
+// Type definitions for @openlibsdev/image-converter 1.1.0: the library (src/image-converter.js).
+// Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/image-converter/
+
 /** Image conversion: decode raster images, HEIC and PDF pages; crop, resize, rotate, flip, filter, reach a target file size; encode to 20+ formats; pack many files into a ZIP. */
 declare const ImageConverter: {
   /** Name, version and release date of the library: {name, version, created}. */
-  readonly APP: Record<string, any>;
+  readonly APP: { readonly name: string; readonly version: string; readonly created?: string; readonly [key: string]: any };
   /** Output format used when none or an unknown one is given ("png"). */
   readonly DEFAULT_FORMAT: string;
   /** Default settings. */

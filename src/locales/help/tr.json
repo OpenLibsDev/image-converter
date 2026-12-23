@@ -1,0 +1,28 @@
+{
+ "sections": [
+  [
+   "Dosya ekleme",
+   "Görüntüleri yükleme alanına bırakın veya dosya seçmek için alana tıklayın: JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIC, PSD veya PDF (her PDF sayfası ayrı bir görüntü olur). Dosyalar sağdaki kuyrukta görünür (telefonda üstte)."
+  ],
+  [
+   "Dönüştürme ayarları",
+   "Ayarlar kartında çıktı biçimini (PNG, JPEG, WebP, AVIF, GIF, BMP, ICO, SVG veya PDF), bir filtreyi, döndürme ve çevirmeleri, kayıplı biçimler için kaliteyi, hedef dosya boyutunu ve gerekirse yeni genişlik ve yüksekliği seçin (zincir düğmesi oranı korur; o olmadan her dosya tam bu boyutta olur)."
+  ],
+  [
+   "Dönüştürme ve indirme",
+   "«Otomatik dönüştürme» açıkken dosyalar hemen ve her ayar değişikliğinden sonra yeniden dönüştürülür; aksi halde «Dönüştür»e basın. Bir dosyayı satırındaki ok düğmesiyle veya tüm dosyaları tek bir ZIP olarak indirin."
+  ],
+  [
+   "Kırpma ve karşılaştırma",
+   "Satırdaki kırpma düğmesi görüntünün kalacak kısmını seçmenizi sağlar. Orijinali ve sonucu karşılaştırmak için bir küçük resme tıklayın; ayırıcıyı sürükleyin."
+  ],
+  [
+   "Geri alma, günlük, içe ve dışa aktarma",
+   "Geri al ve Yinele kuyruk ile ayar değişikliklerini geri alır; Günlük tüm işlemleri ve hataları gösterir. Dışa aktar ayarları bir proje dosyasına kaydeder, İçe aktar onu yükler; kaydedilmemiş iş İçe aktar penceresinden geri yüklenebilir."
+  ],
+  [
+   "Klavye kısayolları",
+   "Ctrl+O — dosya ekle; Enter — dönüştür; Ctrl+Z — geri al; Ctrl+Y veya Ctrl+Shift+Z — yinele; Ctrl+S — Dışa aktar penceresi; Esc — karşılaştırmayı kapat."
+  ]
+ ]
+}
