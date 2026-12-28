@@ -32,12 +32,20 @@
   },
   "keywords": [
     "openlibs",
-    "esm",
     "browser",
-    "bootstrap",
-    "i18n",
+    "esm",
+    "image-converter",
     "image",
-    "converter"
+    "convert",
+    "heic",
+    "webp",
+    "jpeg",
+    "png",
+    "resize",
+    "crop",
+    "compress",
+    "bootstrap",
+    "i18n"
   ],
   "license": "MIT",
   "author": {
