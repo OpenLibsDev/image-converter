@@ -6,6 +6,13 @@
 
 [Live app](https://openlibs.dev/en/app/image-converter/) · [Documentation](https://openlibs.dev/en/lib/image-converter/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/image-converter) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
 
+<a href="https://openlibs.dev/en/app/image-converter/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenLibsDev/image-converter/main/.github/screenshots/dark.png">
+    <img src="https://raw.githubusercontent.com/OpenLibsDev/image-converter/main/.github/screenshots/light.png" alt="Image converter: the app" width="880">
+  </picture>
+</a>
+
 `@openlibsdev/image-converter` is the code of the free [Image converter](https://openlibs.dev/en/app/image-converter/) app on OpenLibs, in two parts:
 
 - **the library** — `import ImageConverter from "@openlibsdev/image-converter"`: an ES module with no interface and no texts, for your own UI;
